@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Learning JavaScript</title>
+
+    <meta name="description" content="Learning a variey of things you can do with JavaScript">
+    <meta name="keywords" content="JavaScript, functions, buttons, variables, operators">
+    <meta name="author" content="Linda DuHadway">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="jsstyle.css">
+</head>
+
+<body>
+
+    <h1>Using buttons, functions, and the onclick Event</h1>
+
+    <h2 id="greeting">Hello</h2>
+
+
+    <section>
+        <h2>Pet Greeting</h2>
+        <label for="petName">Enter your pet's name:</label>
+        <input type="text" id="petName" placeholder="Enter your pet's name">
+        <p id="petGreeting"></p>
+        <button id="petButton" onclick="printPetMessage()">Greet Pet</button>
+    </section>
+
+    <section>
+        <h2>Compute Area</h2>
+        <label for="rectWidth">Enter the width:</label>
+        <input type="text" id="width" placeholder="Enter the width">
+        <br>
+        <label for="rectHeight">Enter the height:</label>
+        <input type="text" id="length" placeholder="Enter the height">
+        <br>
+        <button id="areaButton" onclick="computeArea()">Compute Area</button>
+        <p id="area"></p>
+
+    </section>
+
+    <section>
+        <h2>Compute Sum</h2>
+        <label for="num1">Enter the first number:</label>
+        <input type="text" id="num1" placeholder="Enter the first number">
+        <br>
+        <label for="num2">Enter the second number:</label>
+        <input type="text" id="num2" placeholder="Enter the second number">
+        <br>
+        <button id="sumButton" onclick="computeSum()">Compute Sum</button>
+        <h3 id="sum">&nbsp;</h3>
+
+    </section>
+
+    <section>
+        <h2>Convert Temperature</h2>
+        <label for="temp">Enter the temperature in F:</label>
+        <input type="text" id="temp" placeholder="Enter the temperature in F">
+        <br>
+        <button id="tempButton" onclick="convertTemp()">Convert Temperature</button>
+        <h3 id="convertedTemp">&nbsp;</h3>
+        
+    </section>
+    <script src="functions.js"></script>
+</body>
+
+</html>
